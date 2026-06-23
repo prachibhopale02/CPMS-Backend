@@ -1,0 +1,49 @@
+RELEASE NOTES
+
+Project Name:
+
+Chemito Project Management System
+
+Version:
+
+Version 1.0
+
+Developed At:
+
+Chemito Infotech Pvt. Ltd.
+
+Overview
+
+The Project Management System is a web-based application developed to manage projects, tasks, departments, and team members efficiently. The system provides centralized task assignment, daily progress tracking, workload monitoring, and approval-based task completion.
+
+Key Features
+
+* Secure login and role-based access
+* Admin, Manager, and Employee modules
+* Project and department management
+* Task assignment with priority and due date
+* Daily status update tracking
+* Task approval and completion workflow
+* Employee workload monitoring
+* Task history management
+
+Technologies Used
+
+* React.js
+* Node.js
+* Express.js
+* MySQL
+
+Improvements
+
+* Improved task tracking and team coordination
+* Reduced manual management effort
+* Better workload distribution and monitoring
+* Faster project and task management process
+
+Future Enhancements
+
+* Email notification system
+* Mobile responsive interface
+* Advanced analytics dashboard
+* File attachment support in tasks
